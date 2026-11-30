@@ -36,8 +36,7 @@ Nota: En el ciclo las asignaturas que más me gustan son fundamentos del hardwar
 
 ## Competencias técnicas
 
-* **Sistemas Operativos:** instalación y configuración de Linux y Windows, gestión de usuarios y permisos.
-* **Redes y Servicios:** Lo justito
+* **Sistemas Operativos:** Instalación y configuración de Linux y Windows, gestión de usuarios y permisos.
 * **Herramientas:** Terminal bash, Python, CSS, JS, Lua
 * **Documentación:** Markdown y HTML
 
